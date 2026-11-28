@@ -17,9 +17,10 @@ http://bapbambap.ddns.net:8084/udp/225.1.2.190:30120
 #EXTINF:0,VTV5 (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.131:30120
-#EXTINF:0,VTV5 T�y Nam B#EXTVLCOPT:network-caching=1000
+#EXTINF:0,VTV5 Tây Nam Bộ (HD 8Mbps)
+#EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.2.236:30120
-#EXTINF:0,VTV5 T�y Nguy�n (HD 8Mbps)
+#EXTINF:0,VTV5 Tây Nguyên (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.108:30120
 #EXTINF:0,VTV6 (HD 8Mbps)
@@ -64,25 +65,25 @@ http://bapbambap.ddns.net:8084/udp/225.1.1.192:30120
 #EXTINF:0,HTV9 (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.190:30120
-#EXTINF:0,HTV Th? Thao
+#EXTINF:0,HTV Thể Thao (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.165:30120
-#EXTINF:0,HTVC Ca Nh?c
+#EXTINF:0,HTVC Ca Nhạc (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.185:30120
-#EXTINF:0,HTVC Du L?ch
+#EXTINF:0,HTVC Du Lịch và Cuộc Sống (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.166:30120
-#EXTINF:0,HTVC Gia ��nh
+#EXTINF:0,HTVC Gia Đình (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.170:30120
 #EXTINF:0,HTVC Phim (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.184:30120
-#EXTINF:0,HTVC Ph? N?
+#EXTINF:0,HTVC Phụ Nữ (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.171:30120
-#EXTINF:0,HTVC Thu?n Vi?t
+#EXTINF:0,HTVC Thuần Việt (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.186:30120
 #EXTINF:0,HTVC+ (HD 8Mbps)
@@ -91,130 +92,142 @@ http://bapbambap.ddns.net:8084/udp/225.1.1.181:30120
 #EXTINF:0,SCTV6 (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.188:30120
-#EXTINF:0,H1 | H� N?i 1
-N#EXTVLCOPT:network-caching=1000
+#EXTINF:0,H1 | Hà Nội (HD 8Mbps)
+#EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.2.186:30120
-#EXTINF:0,H2 | H� N?i 2
+#EXTINF:0,H2 | Hà Nội (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.125:30120
-#EXTINF:0,BTV | Bac Ninh
+#EXTINF:0,BTV | Bắc Ninh (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.164:30120
-#EXTINF:0,QTV1 HD
+#EXTINF:0,QTV1 HD | Quảng Ninh (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.2.181:30120
-#EXTINF:0,QTV3 HD
+#EXTINF:0,QTV3 HD | Quảng Ninh (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.2.180:30120
-#EXTINF:0,THP | 
+#EXTINF:0,THP | Hải Phòng (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.44:30120
-#EXTINF:0,THP3 | 
+#EXTINF:0,THP3 | Hải Phòng (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.113:30120
-#EXTINF:0,HUETV | 
-u#EXTVLCOPT:network-caching=1000
+#EXTINF:0,HUETV | Huế (HD 8Mbps)
+#EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.161:30120
-#EXTINF:0,#EXTVLCOPT:network-caching=1000
+#EXTINF:0,ĐNRT1 | Đà Nẵng (HD 8Mbps)
+#EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.147:30120
-#EXTINF:0,#EXTVLCOPT:network-caching=1000
+#EXTINF:0,ĐNRT2 | Đà Nẵng (HD 8Mbps)
+#EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.146:30120
-#EXTINF:0,#EXTVLCOPT:network-caching=1000
+#EXTINF:0,ĐNNRTV1 HD | Đồng Nai (HD 8Mbps)
+#EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.152:30120
-#EXTINF:0,#EXTVLCOPT:network-caching=1000
+#EXTINF:0,ĐNNRTV2 HD | Đồng Nai (HD 8Mbps)
+#EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.151:30120
-#EXTINF:0,#EXTVLCOPT:network-caching=1000
+#EXTINF:0,ĐNNRTV3 HD | Đồng Nai (HD 8Mbps)
+#EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.153:30120
-#EXTINF:0,C#EXTVLCOPT:network-caching=1000
+#EXTINF:0,Cần Thơ 1 (HD 8Mbps)
+#EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.132:30120
-#EXTINF:0,C#EXTVLCOPT:network-caching=1000
+#EXTINF:0,Cần Thơ 2 (HD 8Mbps)
+#EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.157:30120
-#EXTINF:0,C#EXTVLCOPT:network-caching=1000
+#EXTINF:0,Cần Thơ 3 (HD 8Mbps)
+#EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.159:30120
-#EXTINF:0,#EXTVLCOPT:network-caching=1000
+#EXTINF:0,ĐTV | Điện Biên (HD 8Mbps)
+#EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.74:30120
-#EXTINF:0,LTV | Lai Ch�u (HD 8Mbps)
+#EXTINF:0,LTV | Lai Châu (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.2.36:30120
-#EXTINF:0,THLC | L�o Cai (HD 8Mbps)
+#EXTINF:0,THLC | Lào Cai (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.119:30120
-#EXTINF:0,STV HD | S#EXTVLCOPT:network-caching=1000
+#EXTINF:0,STV HD | Sơn La (HD 8Mbps)
+#EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.98:30120
-#EXTINF:0,TTV | Tuy�n Quang (HD 8Mbps)
+#EXTINF:0,TTV | Tuyên Quang (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.2.188:30120
-#EXTINF:0,CRTV | Cao B#EXTVLCOPT:network-caching=1000
+#EXTINF:0,CRTV | Cao Bằng (HD 8Mbps)
+#EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.102:30120
-#EXTINF:0,LSTV HD | L#EXTVLCOPT:network-caching=1000
+#EXTINF:0,LSTV HD | Lạng Sơn (HD 8Mbps)
+#EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.160:30120
-#EXTINF:0,TN | Th�i Nguy�n (HD 8Mbps)
+#EXTINF:0,TN | Thái Nguyên (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.2.179:30120
-#EXTINF:0,PTV |
+#EXTINF:0,PTV | Phú Thọ (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.2.165:30120
-#EXTINF:0,HY | 
-EXTVLCOPT:network-caching=1000
+#EXTINF:0,HY | Hưng Yên (HD 8Mbps)
+#EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.118:30120
-#EXTINF:0,NBTV HD | Ninh B�nh (HD 8Mbps)
+#EXTINF:0,NBTV HD | Ninh Bình (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.2.185:30120
-#EXTINF:0,NTV HD | 
+#EXTINF:0,NTV HD | Nghệ An (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.2.183:30120
-#EXTINF:0,BHTTV | 
+#EXTINF:0,BHTTV | Hà Tĩnh (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.75:30120
-#EXTINF:0,QTTV | 
+#EXTINF:0,QTTV | Quảng Trị (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.117:30120
-#EXTINF:0,QNgTV1 | 
+#EXTINF:0,QNgTV1 | Quảng Ngãi (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.2.174:30120
-#EXTINF:0,QNgTV2 | 
+#EXTINF:0,QNgTV2 | Quảng Ngãi (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.36:30120
 #EXTINF:0,GTV | Gia Lai (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.145:30120
-#EXTINF:0,DRT HD | 
+#EXTINF:0,DRT HD | Đắk Lắk (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.64:30120
-#EXTINF:0,KTV HD | Kh�nh H�a (HD 8Mbps)
+#EXTINF:0,KTV HD | Khánh Hòa (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.133:30120
-#EXTINF:0,KTV1 HD | Kh�nh H�a (HD 8Mbps)
+#EXTINF:0,KTV1 HD | Khánh Hòa (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.2.178:30120
-#EXTINF:0,LTV1 |
+#EXTINF:0,LTV1 | Lâm Đồng (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.2.177:30120
-#EXTINF:0,LTV2 | 
+#EXTINF:0,LTV2 | Lâm Đồng (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.124:30120
-#EXTINF:0,TN | T�y Ninh (HD 8Mbps)
+#EXTINF:0,TN | Tây Ninh (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.162:30120
-#EXTINF:0,TH
+#EXTINF:0,THĐT1 | Đồng Tháp (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.163:30120
-#EXTINF:0,TH
+#EXTINF:0,THĐT2 Miền Tây | Đồng Tháp (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.210:30120
-#EXTINF:0,THVL1 | 
+#EXTINF:0,THVL1 | Vĩnh Long (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.155:30120
-#EXTINF:0,THVL2 | 
+#EXTINF:0,THVL2 | Vĩnh Long (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.154:30120
-#EXTINF:0,THVL3 | 
+#EXTINF:0,THVL3 | Vĩnh Long (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.235:30120
-#EXTINF:0,THVL4 | V
+#EXTINF:0,THVL4 | Vĩnh Long (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.2.25:30120
-#EXTINF:0,THVL5 | V
+#EXTINF:0,THVL5 | Vĩnh Long (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.2.172:30120
 #EXTINF:0,ATV1 | An Giang (HD 8Mbps)
@@ -226,10 +239,10 @@ http://bapbambap.ddns.net:8084/udp/225.1.2.173:30120
 #EXTINF:0,ATV3 | An Giang (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.174:30120
-#EXTINF:0,CTV | C� Mau (HD 8Mbps)
+#EXTINF:0,CTV | Cà Mau (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.104:30120
-#EXTINF:0,TTV | Thanh H�a
+#EXTINF:0,TTV | Thanh Hóa
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.2.184:30120
 #EXTINF:0,ABC Australia (HD 8Mbps)
@@ -352,10 +365,10 @@ http://bapbambap.ddns.net:8084/udp/225.1.3.95:30120
 #EXTINF:0,VTV5 (HD 8.5Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.3.4:30120
-#EXTINF:0,VTV5 T�y Nam B
+#EXTINF:0,VTV5 Tây Nam Bộ (HD 8.5Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.3.42:30120
-#EXTINF:0,VTV5 T�y Nguy�n (HD 8.5Mbps)
+#EXTINF:0,VTV5 Tây Nguyên (HD 8.5Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.3.30:30120
 #EXTINF:0,VTV6 (HD 8.5Mbps)
@@ -373,10 +386,11 @@ http://bapbambap.ddns.net:8084/udp/225.1.3.9:30120
 #EXTINF:0,VTV10 (HD 8.5Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.3.3:30120
-#EXTINF:0,HTV Th
+#EXTINF:0,HTV Thể Thao (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.3.25:30120
-#EXTINF:0,HTVC Thu#EXTVLCOPT:network-caching=1000
+#EXTINF:0,HTVC Thuần Việt (HD 8Mbps)
+#EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.3.28:30120
 #EXTINF:0,SCTV6 (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
@@ -384,7 +398,8 @@ http://bapbambap.ddns.net:8084/udp/225.1.3.34:30120
 #EXTINF:0,HTV3 (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.3.36:30120
-#EXTINF:0,THP+ | H#EXTVLCOPT:network-caching=1000
+#EXTINF:0,THP+ | Hải Phòng (HD 8Mbps)
+#EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.3.46:30120
 #EXTINF:0,Asian Food Network (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
@@ -401,9 +416,11 @@ http://bapbambap.ddns.net:8084/udp/225.1.3.68:30120
 #EXTINF:0,KIX (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.3.78:30120
-#EXTINF:0,THP | H#EXTVLCOPT:network-caching=1000
+#EXTINF:0,THP | Hải Phòng (HD 8Mbps)
+#EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.3.80:30120
-#EXTINF:0,HTVC Gia #EXTVLCOPT:network-caching=1000
+#EXTINF:0,HTVC Gia Đình (HD 8Mbps)
+#EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.3.84:30120
 #EXTINF:0,HTV1 (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
@@ -411,17 +428,20 @@ http://bapbambap.ddns.net:8084/udp/225.1.3.125:30120
 #EXTINF:0,HTV4 (HD 8Mbps)
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.3.127:30120
-#EXTINF:0,TTV | Thanh H�a
+#EXTINF:0,TTV | Thanh Hóa
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.3.165:30120
-#EXTINF:0,Thanh H�a
+#EXTINF:0,Thanh Hóa
 #EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.4.162:30120
-#EXTINF:0,FPT Gi#EXTVLCOPT:network-caching=1000
+#EXTINF:0,FPT Giới Thiệu Chương Trình
+#EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.1.2:30120
-#EXTINF:0,FPT Gi#EXTVLCOPT:network-caching=1000
+#EXTINF:0,FPT Giới Thiệu Chương Trình
+#EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.4.199:30120
-#EXTINF:0,FPT Gi#EXTVLCOPT:network-caching=1000
+#EXTINF:0,FPT Giới Thiệu Chương Trình
+#EXTVLCOPT:network-caching=1000
 http://bapbambap.ddns.net:8084/udp/225.1.4.200:30120
 #EXTINF:0,Multiscreen
 #EXTVLCOPT:network-caching=1000
